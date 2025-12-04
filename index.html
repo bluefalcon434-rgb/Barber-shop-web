@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium barber shop - Expert cuts, classic style, modern service">
+    <title>Elite Barber Shop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="logo" aria-label="Elite Barber Shop">ELITE</div>
+            <ul class="nav-links" role="menubar">
+                <li role="none"><a href="#home" role="menuitem" class="nav-link">Home</a></li>
+                <li role="none"><a href="#services" role="menuitem" class="nav-link">Services</a></li>
+                <li role="none"><a href="#team" role="menuitem" class="nav-link">Team</a></li>
+                <li role="none"><a href="#pricing" role="menuitem" class="nav-link">Pricing</a></li>
+                <li role="none"><a href="#gallery" role="menuitem" class="nav-link">Gallery</a></li>
+                <li role="none"><a href="#testimonials" role="menuitem" class="nav-link">Testimonials</a></li>
+                <li role="none"><a href="#contact" role="menuitem" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" role="banner">
+        <div class="hero-content">
+            <h1 class="hero-headline">Precision Cuts,<br>Timeless Style</h1>
+            <p class="hero-subline">Where craftsmanship meets modern elegance. Experience the art of barbering.</p>
+            <a href="#contact" class="cta-button" aria-label="Book your appointment">Book Now</a>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services" role="region" aria-labelledby="services-heading">
+        <div class="container">
+            <h2 id="services-heading" class="section-heading">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card" tabindex="0">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Classic Cut</h3>
+                    <p class="service-description">Traditional barbering techniques for a timeless look that never goes out of style.</p>
+                </div>
+                <div class="service-card" tabindex="0">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Beard Trim</h3>
+                    <p class="service-description">Expert shaping and styling to keep your beard looking sharp and well-groomed.</p>
+                </div>
+                <div class="service-card" tabindex="0">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                            <line x1="12" y1="18" x2="12" y2="12"/>
+                            <line x1="9" y1="15" x2="15" y2="15"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Hot Towel Shave</h3>
+                    <p class="service-description">Luxurious traditional shave with hot towels for the ultimate grooming experience.</p>
+                </div>
+                <div class="service-card" tabindex="0">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 20V10M12 20V4M6 20v-6"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Hair Styling</h3>
+                    <p class="service-description">Modern styling and finishing touches to complete your perfect look.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team" role="region" aria-labelledby="team-heading">
+        <div class="container">
+            <h2 id="team-heading" class="section-heading">Meet Our Team</h2>
+            <div class="team-grid">
+                <div class="team-card" tabindex="0">
+                    <div class="team-photo" aria-label="Photo of Marcus Johnson">
+                        <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="100" cy="100" r="100" fill="#ffb86b" opacity="0.2"/>
+                            <circle cx="100" cy="80" r="30" fill="#ffb86b" opacity="0.4"/>
+                            <path d="M50 180 Q100 140 150 180" stroke="#ffb86b" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="team-name">Marcus Johnson</h3>
+                    <p class="team-role">Master Barber</p>
+                    <p class="team-bio">15 years of experience in classic and modern barbering techniques.</p>
+                </div>
+                <div class="team-card" tabindex="0">
+                    <div class="team-photo" aria-label="Photo of David Chen">
+                        <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="100" cy="100" r="100" fill="#ffb86b" opacity="0.2"/>
+                            <circle cx="100" cy="80" r="30" fill="#ffb86b" opacity="0.4"/>
+                            <path d="M50 180 Q100 140 150 180" stroke="#ffb86b" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="team-name">David Chen</h3>
+                    <p class="team-role">Senior Stylist</p>
+                    <p class="team-bio">Specialist in contemporary cuts and precision fades.</p>
+                </div>
+                <div class="team-card" tabindex="0">
+                    <div class="team-photo" aria-label="Photo of James Rodriguez">
+                        <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="100" cy="100" r="100" fill="#ffb86b" opacity="0.2"/>
+                            <circle cx="100" cy="80" r="30" fill="#ffb86b" opacity="0.4"/>
+                            <path d="M50 180 Q100 140 150 180" stroke="#ffb86b" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="team-name">James Rodriguez</h3>
+                    <p class="team-role">Beard Specialist</p>
+                    <p class="team-bio">Expert in beard grooming and hot towel shaves.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing" role="region" aria-labelledby="pricing-heading">
+        <div class="container">
+            <h2 id="pricing-heading" class="section-heading">Pricing</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card" tabindex="0">
+                    <h3 class="pricing-tier">Essential</h3>
+                    <div class="pricing-price">
+                        <span class="currency">$</span>
+                        <span class="amount">35</span>
+                    </div>
+                    <ul class="pricing-features" role="list">
+                        <li>Haircut</li>
+                        <li>Basic styling</li>
+                        <li>Consultation</li>
+                    </ul>
+                </div>
+                <div class="pricing-card featured" tabindex="0">
+                    <div class="popular-badge" aria-label="Most popular">Popular</div>
+                    <h3 class="pricing-tier">Premium</h3>
+                    <div class="pricing-price">
+                        <span class="currency">$</span>
+                        <span class="amount">55</span>
+                    </div>
+                    <ul class="pricing-features" role="list">
+                        <li>Haircut & styling</li>
+                        <li>Beard trim</li>
+                        <li>Hot towel treatment</li>
+                        <li>Premium products</li>
+                    </ul>
+                </div>
+                <div class="pricing-card" tabindex="0">
+                    <h3 class="pricing-tier">Elite</h3>
+                    <div class="pricing-price">
+                        <span class="currency">$</span>
+                        <span class="amount">85</span>
+                    </div>
+                    <ul class="pricing-features" role="list">
+                        <li>Full service package</li>
+                        <li>Hot towel shave</li>
+                        <li>Hair treatment</li>
+                        <li>Premium styling</li>
+                        <li>Relaxation time</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery" role="region" aria-labelledby="gallery-heading">
+        <div class="container">
+            <h2 id="gallery-heading" class="section-heading">Gallery</h2>
+            <div class="gallery-grid" role="list">
+                <div class="gallery-item" role="listitem" tabindex="0" data-image="1">
+                    <div class="gallery-placeholder" aria-label="Gallery image 1">
+                        <svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="300" fill="#0d1113"/>
+                            <rect x="50" y="50" width="300" height="200" fill="#ffb86b" opacity="0.1"/>
+                            <circle cx="200" cy="150" r="40" fill="#ffb86b" opacity="0.2"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="gallery-item" role="listitem" tabindex="0" data-image="2">
+                    <div class="gallery-placeholder" aria-label="Gallery image 2">
+                        <svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="300" fill="#0d1113"/>
+                            <rect x="50" y="50" width="300" height="200" fill="#ffb86b" opacity="0.1"/>
+                            <circle cx="200" cy="150" r="40" fill="#ffb86b" opacity="0.2"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="gallery-item" role="listitem" tabindex="0" data-image="3">
+                    <div class="gallery-placeholder" aria-label="Gallery image 3">
+                        <svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="300" fill="#0d1113"/>
+                            <rect x="50" y="50" width="300" height="200" fill="#ffb86b" opacity="0.1"/>
+                            <circle cx="200" cy="150" r="40" fill="#ffb86b" opacity="0.2"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="gallery-item" role="listitem" tabindex="0" data-image="4">
+                    <div class="gallery-placeholder" aria-label="Gallery image 4">
+                        <svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="300" fill="#0d1113"/>
+                            <rect x="50" y="50" width="300" height="200" fill="#ffb86b" opacity="0.1"/>
+                            <circle cx="200" cy="150" r="40" fill="#ffb86b" opacity="0.2"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="gallery-item" role="listitem" tabindex="0" data-image="5">
+                    <div class="gallery-placeholder" aria-label="Gallery image 5">
+                        <svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="300" fill="#0d1113"/>
+                            <rect x="50" y="50" width="300" height="200" fill="#ffb86b" opacity="0.1"/>
+                            <circle cx="200" cy="150" r="40" fill="#ffb86b" opacity="0.2"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="gallery-item" role="listitem" tabindex="0" data-image="6">
+                    <div class="gallery-placeholder" aria-label="Gallery image 6">
+                        <svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="300" fill="#0d1113"/>
+                            <rect x="50" y="50" width="300" height="200" fill="#ffb86b" opacity="0.1"/>
+                            <circle cx="200" cy="150" r="40" fill="#ffb86b" opacity="0.2"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-labelledby="lightbox-caption" aria-hidden="true">
+        <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+        <button class="lightbox-prev" aria-label="Previous image">&#8249;</button>
+        <button class="lightbox-next" aria-label="Next image">&#8250;</button>
+        <div class="lightbox-content">
+            <div class="lightbox-image-container">
+                <div class="lightbox-image" id="lightbox-image"></div>
+            </div>
+            <p class="lightbox-caption" id="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials" role="region" aria-labelledby="testimonials-heading">
+        <div class="container">
+            <h2 id="testimonials-heading" class="section-heading">What Our Clients Say</h2>
+            <div class="testimonial-carousel" role="region" aria-live="polite" aria-label="Customer testimonials">
+                <div class="testimonial-track" id="testimonial-track">
+                    <div class="testimonial-slide active">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">"Best barber shop in town! Marcus gave me the perfect cut and the service was exceptional. Highly recommend!"</p>
+                            <p class="testimonial-author">— Michael Thompson</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">"The hot towel shave is incredible. I've never felt more relaxed. This place is a gem!"</p>
+                            <p class="testimonial-author">— Robert Martinez</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">"Professional service, great atmosphere, and attention to detail. I won't go anywhere else."</p>
+                            <p class="testimonial-author">— Alex Johnson</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-controls" role="group" aria-label="Testimonial navigation">
+                    <button class="testimonial-btn prev" aria-label="Previous testimonial">&#8249;</button>
+                    <div class="testimonial-dots" role="tablist">
+                        <button class="dot active" role="tab" aria-label="Testimonial 1" aria-selected="true" data-slide="0"></button>
+                        <button class="dot" role="tab" aria-label="Testimonial 2" aria-selected="false" data-slide="1"></button>
+                        <button class="dot" role="tab" aria-label="Testimonial 3" aria-selected="false" data-slide="2"></button>
+                    </div>
+                    <button class="testimonial-btn next" aria-label="Next testimonial">&#8250;</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact" role="region" aria-labelledby="contact-heading">
+        <div class="container">
+            <h2 id="contact-heading" class="section-heading">Book Your Appointment</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p class="contact-text">Visit us or give us a call to schedule your appointment.</p>
+                    <div class="contact-details">
+                        <p class="contact-item">
+                            <strong>Phone:</strong>
+                            <a href="tel:+1234567890" aria-label="Call us at 1-234-567-8900">(123) 456-7890</a>
+                        </p>
+                        <p class="contact-item">
+                            <strong>Hours:</strong>
+                            <span>Mon-Sat: 9AM - 7PM<br>Sun: 10AM - 5PM</span>
+                        </p>
+                    </div>
+                </div>
+                <form class="contact-form" aria-label="Booking form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required aria-required="true" pattern="[0-9-+() ]+">
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" name="date" required aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Preferred Time</label>
+                        <select id="time" name="time" required aria-required="true">
+                            <option value="">Select a time</option>
+                            <option value="09:00">9:00 AM</option>
+                            <option value="09:30">9:30 AM</option>
+                            <option value="10:00">10:00 AM</option>
+                            <option value="10:30">10:30 AM</option>
+                            <option value="11:00">11:00 AM</option>
+                            <option value="11:30">11:30 AM</option>
+                            <option value="12:00">12:00 PM</option>
+                            <option value="12:30">12:30 PM</option>
+                            <option value="13:00">1:00 PM</option>
+                            <option value="13:30">1:30 PM</option>
+                            <option value="14:00">2:00 PM</option>
+                            <option value="14:30">2:30 PM</option>
+                            <option value="15:00">3:00 PM</option>
+                            <option value="15:30">3:30 PM</option>
+                            <option value="16:00">4:00 PM</option>
+                            <option value="16:30">4:30 PM</option>
+                            <option value="17:00">5:00 PM</option>
+                            <option value="17:30">5:30 PM</option>
+                            <option value="18:00">6:00 PM</option>
+                            <option value="18:30">6:30 PM</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service</label>
+                        <select id="service" name="service" required aria-required="true">
+                            <option value="">Select a service</option>
+                            <option value="classic-cut">Classic Cut</option>
+                            <option value="beard-trim">Beard Trim</option>
+                            <option value="hot-towel-shave">Hot Towel Shave</option>
+                            <option value="hair-styling">Hair Styling</option>
+                            <option value="premium">Premium Package</option>
+                            <option value="elite">Elite Package</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message (Optional)</label>
+                        <textarea id="message" name="message" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Book Appointment</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <p>&copy; 2024 Elite Barber Shop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
+
